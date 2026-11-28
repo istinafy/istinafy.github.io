@@ -13,6 +13,11 @@ window.SITE_CONFIG = {
   legal: { kvk: "", btw: "", address: "", termsUrl: "", privacyUrl: "" },
   // Lawyer portal sign-in address; empty sends "Giriş" to an e-mail asking for portal access.
   portalUrl: "",
+  // Which doors site-uret.js builds. public: false (lawyer pilot, 28.11.2026) turns every page for individuals and
+  // companies into a redirect to the lawyer site and keeps it out of the sitemap; true brings those pages back unchanged.
+  doors: { lawyer: true, public: false },
+  // Countries whose rules the lawyer tools serve; "active" means in the pilot.
+  countries: { NL: "active" },
   defaultLang: "tr",
   languages: [
     { code: "tr", name: "Türkçe", dir: "ltr" },

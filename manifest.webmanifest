@@ -1,9 +1,9 @@
 {
   "name": "ISTINAFY",
   "short_name": "ISTINAFY",
-  "description": "İltica itirazından iş, aile, kira, idare ve ceza hukukuna: belgenizi okuruz, son gününüzü hesaplarız, dilekçenizi kaynaklı hazırlarız.",
-  "lang": "tr",
-  "start_url": "/tr/",
+  "description": "Conceptprocesstukken, onderzoeksmemo's en dossieranalyses voor advocaten in elk rechtsgebied, elke verwijzing getoetst aan de officiële bron.",
+  "lang": "nl",
+  "start_url": "/nl/advocaten/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
