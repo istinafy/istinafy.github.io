@@ -7,6 +7,8 @@
   <id>https://istinafy.com/nl/kenniscentrum/feed.xml</id>
   <updated>2026-11-28T00:00:00Z</updated>
   <author><name>ISTINAFY</name></author>
+  <icon>https://istinafy.com/img/icon-192.png</icon>
+  <logo>https://istinafy.com/img/icon-512.png</logo>
   <entry>
     <title>O/GS-tegemoetkoming: Dienst Toeslagen moet &quot;geen O/GS&quot; onderbouwen met stukken uit het invorderingsdossier</title>
     <link rel="alternate" type="text/html" href="https://istinafy.com/nl/kenniscentrum/rvs-toeslagen-ogs-invorderingsdossier-stukken/"/>
