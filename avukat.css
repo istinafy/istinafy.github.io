@@ -473,6 +473,7 @@ html[lang="nl"] .facts, html[lang="nl"] .dal { -webkit-hyphens: auto; hyphens: a
 .tm-o ul { padding-inline-start: 18px; display: grid; gap: 6px; color: var(--fg2); }
 .tm-o .w8 { color: var(--warn); }
 .tm-o .err { color: var(--warn); font-weight: var(--w-ui); }
+.tm-o .go { margin-top: 0; padding-top: var(--s2); border-top: 1px solid var(--line); }
 .tbl { overflow-x: auto; margin-top: var(--s5); border: 1px solid var(--line); border-radius: var(--r); }
 .tt { width: 100%; border-collapse: collapse; font-size: var(--t-base); line-height: var(--lh-base); letter-spacing: var(--tr-base); font-variant-numeric: tabular-nums; }
 .tt th { text-align: start; font-size: var(--t-xs); line-height: var(--lh-xs); font-weight: var(--w-ui); letter-spacing: var(--tr-caps); text-transform: uppercase; color: var(--mute); padding: var(--s1h) var(--s2); border-bottom: 1px solid var(--line); background: var(--bg2); }

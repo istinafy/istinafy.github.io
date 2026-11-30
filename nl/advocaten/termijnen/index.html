@@ -6,11 +6,11 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-riitXBKGtl5y5ccA7GF6ccqJuwEVP5tm8j0ff/fbw9U=' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
   <title>Termijncalculator voor advocaten — ISTINAFY</title>
-  <meta name="description" content="Bereken een wettelijke termijn, verschoven naar de eerstvolgende werkdag volgens de Algemene termijnenwet, met aparte instellingen voor vreemdelingenrecht.">
+  <meta name="description" content="Bereken wettelijke termijnen in civiel, arbeids-, bestuurs-, straf-, faillissements- en vreemdelingenrecht, verschoven volgens de Algemene termijnenwet.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Termijncalculator voor advocaten">
-  <meta property="og:description" content="Bereken een wettelijke termijn, verschoven naar de eerstvolgende werkdag volgens de Algemene termijnenwet, met aparte instellingen voor vreemdelingenrecht.">
+  <meta property="og:description" content="Bereken wettelijke termijnen in civiel, arbeids-, bestuurs-, straf-, faillissements- en vreemdelingenrecht, verschoven volgens de Algemene termijnenwet.">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
@@ -29,9 +29,9 @@
   <link rel="icon" href="/img/icon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/img/icon-180.png">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="stylesheet" href="/avukat.css?v=79e108f7b8">
+  <link rel="stylesheet" href="/avukat.css?v=83007efc33">
   <script>document.documentElement.className += " js";</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://istinafy.com/#org","name":"ISTINAFY","url":"https://istinafy.com/","logo":"https://istinafy.com/img/icon-180.png","email":"istinafy@gmail.com","sameAs":["https://www.instagram.com/istinafy/","https://www.tiktok.com/@istinafyy","https://www.youtube.com/@istinafy","https://www.facebook.com/istinafyy"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"istinafy@gmail.com","availableLanguage":["tr","ku","ar","es","fr","en","nl"]}},{"@type":"WebSite","@id":"https://istinafy.com/#website","name":"ISTINAFY","url":"https://istinafy.com/","inLanguage":["tr","ku","ar","es","fr","en","nl"],"publisher":{"@id":"https://istinafy.com/#org"}},{"@type":"WebPage","@id":"https://istinafy.com/nl/advocaten/termijnen/#webpage","url":"https://istinafy.com/nl/advocaten/termijnen/","name":"Termijncalculator voor advocaten","description":"Bereken een wettelijke termijn, verschoven naar de eerstvolgende werkdag volgens de Algemene termijnenwet, met aparte instellingen voor vreemdelingenrecht.","inLanguage":"nl","isPartOf":{"@id":"https://istinafy.com/#website"},"dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ISTINAFY","item":"https://istinafy.com/nl/advocaten/"},{"@type":"ListItem","position":2,"name":"Termijncalculator voor advocaten","item":"https://istinafy.com/nl/advocaten/termijnen/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://istinafy.com/#org","name":"ISTINAFY","url":"https://istinafy.com/","logo":"https://istinafy.com/img/icon-180.png","email":"istinafy@gmail.com","sameAs":["https://www.instagram.com/istinafy/","https://www.tiktok.com/@istinafyy","https://www.youtube.com/@istinafy","https://www.facebook.com/istinafyy"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"istinafy@gmail.com","availableLanguage":["tr","ku","ar","es","fr","en","nl"]}},{"@type":"WebSite","@id":"https://istinafy.com/#website","name":"ISTINAFY","url":"https://istinafy.com/","inLanguage":["tr","ku","ar","es","fr","en","nl"],"publisher":{"@id":"https://istinafy.com/#org"}},{"@type":"WebPage","@id":"https://istinafy.com/nl/advocaten/termijnen/#webpage","url":"https://istinafy.com/nl/advocaten/termijnen/","name":"Termijncalculator voor advocaten","description":"Bereken wettelijke termijnen in civiel, arbeids-, bestuurs-, straf-, faillissements- en vreemdelingenrecht, verschoven volgens de Algemene termijnenwet.","inLanguage":"nl","isPartOf":{"@id":"https://istinafy.com/#website"},"dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ISTINAFY","item":"https://istinafy.com/nl/advocaten/"},{"@type":"ListItem","position":2,"name":"Termijncalculator voor advocaten","item":"https://istinafy.com/nl/advocaten/termijnen/"}]}]}</script>
 </head>
 <body class="av">
   <a class="skip" href="#main">Naar de inhoud</a>
@@ -51,6 +51,28 @@
   <section class="sec" id="hesap"><div class="w">
     <form class="tm" id="tm" novalidate>
       <div class="tm-f"><label for="tm-k">Soort termijn</label><select id="tm-k">
+        <optgroup label="Burgerlijk procesrecht">
+        <option value="hb" data-k="hb">Hoger beroep, dagvaardingsprocedure — 3 maanden</option>
+        <option value="hb_kg" data-k="hb_kg">Hoger beroep, kort geding — 4 weken</option>
+        <option value="hb_vz" data-k="hb_vz">Hoger beroep, verzoekschriftprocedure — 3 maanden</option>
+        <option value="cas" data-k="cas">Cassatie, dagvaardingsprocedure — 3 maanden</option>
+        <option value="cas_kg" data-k="cas_kg">Cassatie, kort geding — 8 weken</option>
+        <option value="cas_vz" data-k="cas_vz">Cassatie, verzoekschriftprocedure — 3 maanden</option>
+        </optgroup>
+        <optgroup label="Arbeidsrecht">
+        <option value="ontslag" data-k="ontslag">Vernietiging opzegging, ook ontslag op staande voet — 2 maanden na einde arbeidsovereenkomst</option>
+        </optgroup>
+        <optgroup label="Bestuursrecht">
+        <option value="awb" data-k="awb">Bezwaar of beroep — 6 weken na bekendmaking</option>
+        </optgroup>
+        <optgroup label="Strafrecht">
+        <option value="sv_hb" data-k="sv_hb">Hoger beroep, strafvonnis — 14 dagen</option>
+        <option value="sv_cas" data-k="sv_cas">Cassatie, strafarrest — 14 dagen</option>
+        </optgroup>
+        <optgroup label="Insolventierecht">
+        <option value="fw_hb" data-k="fw_hb">Hoger beroep, faillietverklaring (gehoorde schuldenaar) — 8 dagen</option>
+        </optgroup>
+        <optgroup label="Vreemdelingen- en asielrecht">
         <option value="0" data-k="normal">Beroep, gewone afwijzing (aanvraag vanaf 12 juni 2026) — 14 dagen</option>
         <option value="1" data-k="eski">Beroep, afwijzing (aanvraag vóór 12 juni 2026, binnen de dagen van de algemene asielprocedure) — 1 week</option>
         <option value="2" data-k="hizli">Beroep, versnelde procedure — 7 dagen</option>
@@ -62,6 +84,7 @@
         <option value="8" data-k="ust_kisa">Hoger beroep (beroepstermijn was 1 week) — 14 dagen, vanaf de uitspraak</option>
         <option value="9" data-k="ust_uzun">Hoger beroep (beroepstermijn was 2 weken) — 28 dagen, vanaf de uitspraak</option>
         <option value="10" data-k="ust_eski">Hoger beroep (aanvraag vóór 12 juni 2026) — 1 week, vanaf de uitspraak</option>
+        </optgroup>
         <option value="x" data-k="x">Andere wettelijke termijn</option>
       </select></div>
       <div class="tm-f" id="tm-x" hidden><label for="tm-n">Termijn</label><div class="tm-r"><input id="tm-n" type="number" min="1" max="999" inputmode="numeric"><select id="tm-u" aria-label="Eenheid"><option value="d">dagen</option><option value="w">weken</option><option value="m">maanden</option></select></div></div>
@@ -69,7 +92,7 @@
       <div class="tm-f"><button class="b p" type="submit">Bereken</button></div>
     </form>
     <div class="tm-o" id="tm-o" aria-live="polite" hidden></div>
-    <p class="go">Loopt de termijn? Vraag een concept aan, met levermoment vóór de laatste dag. <a class="ul" href="/nl/advocaten/aanvragen/">Eerste dossier aanvragen</a></p>
+    <p class="go" id="tm-go">Loopt de termijn? Vraag een concept aan, met levermoment vóór de laatste dag. <a class="ul" href="/nl/advocaten/aanvragen/">Eerste dossier aanvragen</a></p>
     <ul id="tm-msg" hidden>
       <li data-k="res">Laatste dag:</li>
       <li data-k="left">Resterende dagen:</li>
@@ -83,6 +106,18 @@
       <li data-k="pre">Voor aanvragen van vóór 12 juni 2026 gelden de termijnen van de oude wet. De termijn voor beroep en hoger beroep is 1 week bij een afwijzing binnen de dagen van de algemene asielprocedure en bij een besluit waarbij de aanvraag niet in behandeling is genomen, niet-ontvankelijk is verklaard, als kennelijk ongegrond is afgewezen of buiten behandeling is gesteld; bij een andere afwijzing in de verlengde asielprocedure bedraagt die 4 weken. Deze datum is berekend met 1 week.</li>
       <li data-k="shift">Valt de laatste dag in het weekend of op een feestdag, dan geldt de eerstvolgende werkdag (art. 1 Atw).</li>
       <li data-k="custom">Controleer bij een zelf ingevoerde termijn of de Algemene termijnenwet daarop van toepassing is.</li>
+      <li data-k="noatw">Op een termijn van deze lengte is de Algemene termijnenwet niet van toepassing (art. 4 Atw); de laatste dag is niet verschoven.</li>
+      <li data-k="b_hb">Grondslag: art. 339 lid 1 Rv. De termijn loopt vanaf de dag van de uitspraak; de laatste dag is dezelfde datum drie maanden later.</li>
+      <li data-k="b_hb_kg">Grondslag: art. 339 lid 2 Rv. De termijn loopt vanaf de dag van de uitspraak.</li>
+      <li data-k="b_hb_vz">Grondslag: art. 358 lid 2 Rv. Deze termijn geldt voor de verzoeker en de verschenen belanghebbenden; voor andere belanghebbenden loopt hij vanaf de betekening of vanaf het moment dat de beschikking hun op andere wijze bekend is geworden.</li>
+      <li data-k="b_cas">Grondslag: art. 402 lid 1 Rv. De termijn loopt vanaf de dag van de uitspraak, tenzij de wet een kortere cassatietermijn voorschrijft.</li>
+      <li data-k="b_cas_kg">Grondslag: art. 402 lid 2 jo. art. 339 lid 2 Rv: het dubbele van de termijn voor hoger beroep.</li>
+      <li data-k="b_cas_vz">Grondslag: art. 426 lid 1 Rv. De termijn loopt vanaf de dag van de uitspraak; schrijft de wet voor hoger beroep een kortere termijn voor, dan is de cassatietermijn het dubbele daarvan (lid 2).</li>
+      <li data-k="b_ontslag">Grondslag: art. 7:686a lid 4 onder a BW. Vul als begindatum de dag in waarop de arbeidsovereenkomst is geëindigd.</li>
+      <li data-k="b_awb">Grondslag: art. 6:7 en 6:8 lid 1 Awb. De termijn vangt aan met ingang van de dag na die waarop het besluit op de voorgeschreven wijze is bekendgemaakt.</li>
+      <li data-k="b_sv_hb">Grondslag: art. 408 lid 1 Sv. Geldt als de verdachte is verschenen of de zittingsdag tevoren kende; in andere gevallen loopt de termijn vanaf het moment dat de einduitspraak de verdachte bekend is (lid 2).</li>
+      <li data-k="b_sv_cas">Grondslag: art. 432 lid 1 Sv. Geldt als de verdachte is verschenen of de zittingsdag tevoren kende; andere gevallen regelt lid 2.</li>
+      <li data-k="b_fw_hb">Grondslag: art. 8 lid 1 Fw, voor de gehoorde schuldenaar, na de dag der uitspraak; een schuldenaar die niet is gehoord, heeft veertien dagen voor verzet (lid 2).</li>
     </ul>
   </div></section>
   <section class="sec" id="genel"><div class="w">
@@ -115,9 +150,9 @@
       <div><p class="lbl">Juridisch</p><ul><li><a href="/nl/advocaten/privacy/">Privacyverklaring</a></li><li><a href="/nl/advocaten/voorwaarden/">Voorwaarden</a></li></ul></div>
     <p class="c cp">© 2026 ISTINAFY</p>
   </div></footer>
-  <script src="/js/ust.js?v=79e108f7b8"></script>
-  <script src="/deadline.js?v=79e108f7b8"></script>
-  <script src="/ulke.js?v=79e108f7b8"></script>
-  <script src="/js/termijn.js?v=79e108f7b8"></script>
+  <script src="/js/ust.js?v=83007efc33"></script>
+  <script src="/deadline.js?v=83007efc33"></script>
+  <script src="/ulke.js?v=83007efc33"></script>
+  <script src="/js/termijn.js?v=83007efc33"></script>
 </body>
 </html>

@@ -6,11 +6,11 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-riitXBKGtl5y5ccA7GF6ccqJuwEVP5tm8j0ff/fbw9U=' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
   <title>Deadline calculator for lawyers — ISTINAFY</title>
-  <meta name="description" content="Work out a Dutch statutory time limit, moved to the next working day under the General Time Limits Act (Atw), with separate settings for immigration law.">
+  <meta name="description" content="Work out Dutch statutory time limits in civil, employment, administrative, criminal, insolvency and immigration law, moved under the General Time Limits Act.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Deadline calculator for lawyers">
-  <meta property="og:description" content="Work out a Dutch statutory time limit, moved to the next working day under the General Time Limits Act (Atw), with separate settings for immigration law.">
+  <meta property="og:description" content="Work out Dutch statutory time limits in civil, employment, administrative, criminal, insolvency and immigration law, moved under the General Time Limits Act.">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
@@ -29,9 +29,9 @@
   <link rel="icon" href="/img/icon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/img/icon-180.png">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="stylesheet" href="/avukat.css?v=79e108f7b8">
+  <link rel="stylesheet" href="/avukat.css?v=83007efc33">
   <script>document.documentElement.className += " js";</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://istinafy.com/#org","name":"ISTINAFY","url":"https://istinafy.com/","logo":"https://istinafy.com/img/icon-180.png","email":"istinafy@gmail.com","sameAs":["https://www.instagram.com/istinafy/","https://www.tiktok.com/@istinafyy","https://www.youtube.com/@istinafy","https://www.facebook.com/istinafyy"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"istinafy@gmail.com","availableLanguage":["tr","ku","ar","es","fr","en","nl"]}},{"@type":"WebSite","@id":"https://istinafy.com/#website","name":"ISTINAFY","url":"https://istinafy.com/","inLanguage":["tr","ku","ar","es","fr","en","nl"],"publisher":{"@id":"https://istinafy.com/#org"}},{"@type":"WebPage","@id":"https://istinafy.com/en/lawyers/deadlines/#webpage","url":"https://istinafy.com/en/lawyers/deadlines/","name":"Deadline calculator for lawyers","description":"Work out a Dutch statutory time limit, moved to the next working day under the General Time Limits Act (Atw), with separate settings for immigration law.","inLanguage":"en","isPartOf":{"@id":"https://istinafy.com/#website"},"dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ISTINAFY","item":"https://istinafy.com/en/lawyers/"},{"@type":"ListItem","position":2,"name":"Deadline calculator for lawyers","item":"https://istinafy.com/en/lawyers/deadlines/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://istinafy.com/#org","name":"ISTINAFY","url":"https://istinafy.com/","logo":"https://istinafy.com/img/icon-180.png","email":"istinafy@gmail.com","sameAs":["https://www.instagram.com/istinafy/","https://www.tiktok.com/@istinafyy","https://www.youtube.com/@istinafy","https://www.facebook.com/istinafyy"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"istinafy@gmail.com","availableLanguage":["tr","ku","ar","es","fr","en","nl"]}},{"@type":"WebSite","@id":"https://istinafy.com/#website","name":"ISTINAFY","url":"https://istinafy.com/","inLanguage":["tr","ku","ar","es","fr","en","nl"],"publisher":{"@id":"https://istinafy.com/#org"}},{"@type":"WebPage","@id":"https://istinafy.com/en/lawyers/deadlines/#webpage","url":"https://istinafy.com/en/lawyers/deadlines/","name":"Deadline calculator for lawyers","description":"Work out Dutch statutory time limits in civil, employment, administrative, criminal, insolvency and immigration law, moved under the General Time Limits Act.","inLanguage":"en","isPartOf":{"@id":"https://istinafy.com/#website"},"dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ISTINAFY","item":"https://istinafy.com/en/lawyers/"},{"@type":"ListItem","position":2,"name":"Deadline calculator for lawyers","item":"https://istinafy.com/en/lawyers/deadlines/"}]}]}</script>
 </head>
 <body class="av">
   <a class="skip" href="#main">Skip to content</a>
@@ -51,6 +51,28 @@
   <section class="sec" id="hesap"><div class="w">
     <form class="tm" id="tm" novalidate>
       <div class="tm-f"><label for="tm-k">Type of deadline</label><select id="tm-k">
+        <optgroup label="Civil procedure">
+        <option value="hb" data-k="hb">Appeal, writ-of-summons procedure — 3 months</option>
+        <option value="hb_kg" data-k="hb_kg">Appeal, interim relief (kort geding) — 4 weeks</option>
+        <option value="hb_vz" data-k="hb_vz">Appeal, petition procedure (verzoekschrift) — 3 months</option>
+        <option value="cas" data-k="cas">Cassation, writ-of-summons procedure — 3 months</option>
+        <option value="cas_kg" data-k="cas_kg">Cassation, interim relief — 8 weeks</option>
+        <option value="cas_vz" data-k="cas_vz">Cassation, petition procedure — 3 months</option>
+        </optgroup>
+        <optgroup label="Employment law">
+        <option value="ontslag" data-k="ontslag">Annulment of termination, summary dismissal included — 2 months from the end of the contract</option>
+        </optgroup>
+        <optgroup label="Administrative law">
+        <option value="awb" data-k="awb">Objection or appeal (bezwaar, beroep) — 6 weeks from notification</option>
+        </optgroup>
+        <optgroup label="Criminal law">
+        <option value="sv_hb" data-k="sv_hb">Appeal, criminal judgment — 14 days</option>
+        <option value="sv_cas" data-k="sv_cas">Cassation, criminal judgment — 14 days</option>
+        </optgroup>
+        <optgroup label="Insolvency law">
+        <option value="fw_hb" data-k="fw_hb">Appeal, bankruptcy order (debtor heard) — 8 days</option>
+        </optgroup>
+        <optgroup label="Immigration and asylum law">
         <option value="0" data-k="normal">Appeal, regular rejection (application from 12 June 2026) — 14 days</option>
         <option value="1" data-k="eski">Appeal, rejection (application before 12 June 2026, within the days of the general asylum procedure) — 1 week</option>
         <option value="2" data-k="hizli">Appeal, accelerated procedure — 7 days</option>
@@ -62,6 +84,7 @@
         <option value="8" data-k="ust_kisa">Further appeal (appeal deadline was 1 week) — 14 days, from the ruling</option>
         <option value="9" data-k="ust_uzun">Further appeal (appeal deadline was 2 weeks) — 28 days, from the ruling</option>
         <option value="10" data-k="ust_eski">Further appeal (application before 12 June 2026) — 1 week, from the ruling</option>
+        </optgroup>
         <option value="x" data-k="x">Other statutory deadline</option>
       </select></div>
       <div class="tm-f" id="tm-x" hidden><label for="tm-n">Length</label><div class="tm-r"><input id="tm-n" type="number" min="1" max="999" inputmode="numeric"><select id="tm-u" aria-label="Unit"><option value="d">days</option><option value="w">weeks</option><option value="m">months</option></select></div></div>
@@ -69,7 +92,7 @@
       <div class="tm-f"><button class="b p" type="submit">Calculate</button></div>
     </form>
     <div class="tm-o" id="tm-o" aria-live="polite" hidden></div>
-    <p class="go">Is the clock running? Request a draft with a delivery time before the last day. <a class="ul" href="/en/lawyers/request/">Request your first matter</a></p>
+    <p class="go" id="tm-go">Is the clock running? Request a draft with a delivery time before the last day. <a class="ul" href="/en/lawyers/request/">Request your first matter</a></p>
     <ul id="tm-msg" hidden>
       <li data-k="res">Last day:</li>
       <li data-k="left">Days left:</li>
@@ -83,6 +106,18 @@
       <li data-k="pre">For applications made before 12 June 2026 the terms of the old law apply. The term for the appeal and the further appeal is 1 week for a rejection given within the few days of the general asylum procedure (algemene asielprocedure) and for a decision not taking up the application, declaring it inadmissible or manifestly unfounded, or setting it aside; it is 4 weeks for any other rejection in the extended procedure (verlengde asielprocedure). This date is calculated with 1 week.</li>
       <li data-k="shift">If the last day falls on a weekend or public holiday, the next working day applies (art. 1 Atw).</li>
       <li data-k="custom">For a deadline you enter yourself, check whether the Algemene termijnenwet applies to it.</li>
+      <li data-k="noatw">The Algemene termijnenwet does not apply to a term of this length (art. 4 Atw); the last day has not been moved.</li>
+      <li data-k="b_hb">Basis: art. 339(1) Rv. The term runs from the day of the judgment; the last day is the same date three months later.</li>
+      <li data-k="b_hb_kg">Basis: art. 339(2) Rv. The term runs from the day of the judgment.</li>
+      <li data-k="b_hb_vz">Basis: art. 358(2) Rv. This term applies to the petitioner and the interested parties who appeared; for other interested parties it runs from service or from when they otherwise learned of the decision.</li>
+      <li data-k="b_cas">Basis: art. 402(1) Rv. The term runs from the day of the judgment, unless the law sets a shorter term for cassation.</li>
+      <li data-k="b_cas_kg">Basis: art. 402(2) read with art. 339(2) Rv: twice the term for appeal.</li>
+      <li data-k="b_cas_vz">Basis: art. 426(1) Rv. The term runs from the day of the decision; where the law sets a shorter term for appeal, the cassation term is twice that (para. 2).</li>
+      <li data-k="b_ontslag">Basis: art. 7:686a(4)(a) BW. Enter the day the employment contract ended as the start date.</li>
+      <li data-k="b_awb">Basis: arts. 6:7 and 6:8(1) Awb. The term starts on the day after the decision was notified in the prescribed way.</li>
+      <li data-k="b_sv_hb">Basis: art. 408(1) Sv. Applies if the accused appeared or knew the hearing date in advance; in other cases the term runs from when the final judgment became known to the accused (para. 2).</li>
+      <li data-k="b_sv_cas">Basis: art. 432(1) Sv. Applies if the accused appeared or knew the hearing date in advance; other cases are governed by para. 2.</li>
+      <li data-k="b_fw_hb">Basis: art. 8(1) Fw, for a debtor who was heard, from the day after the judgment; a debtor who was not heard has fourteen days to lodge an objection (verzet, para. 2).</li>
     </ul>
   </div></section>
   <section class="sec" id="genel"><div class="w">
@@ -115,9 +150,9 @@
       <div><p class="lbl">Legal</p><ul><li><a href="/en/lawyers/privacy/">Privacy statement</a></li><li><a href="/en/lawyers/terms/">Terms</a></li></ul></div>
     <p class="c cp">© 2026 ISTINAFY</p>
   </div></footer>
-  <script src="/js/ust.js?v=79e108f7b8"></script>
-  <script src="/deadline.js?v=79e108f7b8"></script>
-  <script src="/ulke.js?v=79e108f7b8"></script>
-  <script src="/js/termijn.js?v=79e108f7b8"></script>
+  <script src="/js/ust.js?v=83007efc33"></script>
+  <script src="/deadline.js?v=83007efc33"></script>
+  <script src="/ulke.js?v=83007efc33"></script>
+  <script src="/js/termijn.js?v=83007efc33"></script>
 </body>
 </html>
