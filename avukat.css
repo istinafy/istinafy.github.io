@@ -110,7 +110,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 ::selection { background: color-mix(in srgb, var(--fg) 16%, transparent); }
 a { color: inherit; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
-h1, h2, h3 { font-family: var(--f); font-weight: var(--w-head); text-wrap: balance; }
+h1, h2, h3 { font-family: var(--f); font-weight: var(--w-head); text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
 h1 { font-size: var(--t-4xl); line-height: var(--lh-4xl); letter-spacing: var(--tr-4xl); }
 h2 { font-size: var(--t-3xl); line-height: var(--lh-3xl); letter-spacing: var(--tr-3xl); }
 h3 { font-size: var(--t-lg); line-height: 1.35; letter-spacing: var(--tr-lg); }
@@ -212,6 +212,8 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
    the way to its source.") stays on one line from 640px up; at 72px it needed 1095px of a 1088px column. */
 .hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: var(--lh-4xl); margin-top: var(--s2); }
 .hero h1 em { font-style: normal; color: var(--mute); }
+/* 04-12: at 320 px a 40 px "vertrouwelijkheid" is wider than the column and widens the mobile layout viewport; hyphenation is not available in every browser. */
+@media (max-width: 359px) { h1, .phd h1, .hero h1 { font-size: 32px; } }
 .lead { margin-top: var(--s4); font-size: var(--t-lg); line-height: var(--lh-lg); letter-spacing: var(--tr-lg); color: var(--fg2); max-width: 576px; }
 .hb { display: flex; flex-wrap: wrap; gap: var(--s1h); margin-top: var(--s4); }
 .hn { margin-top: var(--s2); font-size: var(--t-sm); line-height: var(--lh-sm); letter-spacing: 0; color: var(--mute); }
