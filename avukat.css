@@ -114,7 +114,8 @@ h1, h2, h3 { font-family: var(--f); font-weight: var(--w-head); text-wrap: balan
 h1 { font-size: var(--t-4xl); line-height: var(--lh-4xl); letter-spacing: var(--tr-4xl); }
 h2 { font-size: var(--t-3xl); line-height: var(--lh-3xl); letter-spacing: var(--tr-3xl); }
 h3 { font-size: var(--t-lg); line-height: 1.35; letter-spacing: var(--tr-lg); }
-h1 em, h2 em, h3 em { font-style: normal; }
+/* No slanted text anywhere (owner, 30.11): book titles, emphasis and browser-italic elements stay upright. */
+em, i, cite, dfn, var, address { font-style: normal; }
 img { max-width: 100%; }
 [hidden] { display: none !important; }
 /* No border-radius here: the ring follows each element's own shape (pill buttons stay pills). */
@@ -211,7 +212,7 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
 /* Hero only: 6vw and a 68px cap instead of --t-4xl (6.4vw, 72px), measured so the longest second line (EN, "grounded all
    the way to its source.") stays on one line from 640px up; at 72px it needed 1095px of a 1088px column. */
 .hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: var(--lh-4xl); margin-top: var(--s2); }
-.hero h1 em { font-style: normal; color: var(--mute); }
+.hero h1 em { color: var(--mute); }
 /* 04-12: at 320 px a 40 px "vertrouwelijkheid" is wider than the column and widens the mobile layout viewport; hyphenation is not available in every browser. */
 @media (max-width: 359px) { h1, .phd h1, .hero h1 { font-size: 32px; } }
 .lead { margin-top: var(--s4); font-size: var(--t-lg); line-height: var(--lh-lg); letter-spacing: var(--tr-lg); color: var(--fg2); max-width: 576px; }
