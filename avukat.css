@@ -164,13 +164,21 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
 .lang a:hover { color: var(--fg); }
 .lang a[aria-current] { color: var(--fg); font-weight: var(--w-head); }
 .act .lang { margin-inline-end: var(--s1); }
-.mb { display: none; }
+.act .cs { display: none; }
+/* Menu button: three lines in a 44px circle (07-12: the word "Menu" took the room the login button needs on a phone). */
+.mb { display: none; width: 44px; min-height: 44px; height: 44px; padding: 0; flex: none; }
+.mbi, .mbi::before, .mbi::after { display: block; width: 16px; height: 1.5px; border-radius: 1px; background: var(--fg); position: relative; content: ""; transition: transform var(--dur), background var(--dur); }
+.mbi::before { position: absolute; top: -5px; }
+.mbi::after { position: absolute; top: 5px; }
+.hd.open .mbi { background: transparent; }
+.hd.open .mbi::before { transform: translateY(5px) rotate(45deg); }
+.hd.open .mbi::after { transform: translateY(-5px) rotate(-45deg); }
 /* Just above the menu breakpoint the Dutch header needed ~27px more than it had (measured at 1184px); tighter gaps fit it. */
 @media (max-width: 1280px) { .hd .w { gap: var(--s2); } .nav { gap: var(--s2); } .act .lang { margin-inline-end: 0; } }
 @media (max-width: 1180px) {
-  .nav, .act .lang, .act .g { display: none; }
+  .nav, .act .lang { display: none; }
   .act { margin-inline-start: auto; }
-  .mb { display: inline-flex; }
+  .mb { display: inline-flex; align-items: center; justify-content: center; }
   .hd.open .nav { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; inset-inline: 0; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow);
     padding: var(--s1) max(16px, env(safe-area-inset-right, 0px)) var(--s3) max(16px, env(safe-area-inset-left, 0px)); max-height: calc(100vh - 64px); overflow-y: auto; }
   .hd.open .nav a { padding-block: var(--s1h); border-bottom: 1px solid var(--line); font-size: var(--t-md); line-height: var(--lh-md); }
@@ -179,7 +187,19 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
   .hd.open .nav .lang { display: flex; gap: var(--s2); padding-block: var(--s1h); border-bottom: 1px solid var(--line); }
   .hd.open .nav .lang a { border: 0; padding: var(--s0) 0; font-size: var(--t-base); line-height: var(--lh-base); }
 }
-@media (max-width: 560px) { .act { display: none; } .mb { margin-inline-start: auto; } .mark small { display: none; } }
+/* Phone: wordmark, login, short sign-up label and the menu circle on one 64px row (measured from 320px up). */
+@media (max-width: 560px) {
+  .hd .w { gap: var(--s1); }
+  .act { gap: 6px; }
+  .act .cl { display: none; }
+  .act .cs { display: inline; }
+  .act .b.sm { padding: 0 14px; }
+  .act .b.g { border-color: transparent; padding: 0 10px; }
+  .mark small { display: none; }
+}
+@media (max-width: 399px) { .hd .w { gap: 6px; } .mark { letter-spacing: .06em; } .act { gap: 2px; } .act .b.p { padding: 0 10px; } .act .b.g { padding: 0 6px; } }
+/* Below 360px the logo square stands alone; the name stays in the link for screen readers. */
+@media (max-width: 359px) { .mark .mw { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .mark { min-width: 44px; min-height: 44px; } }
 
 /* Sections */
 .sec { padding-block: var(--s7); border-top: 1px solid var(--line); }
@@ -191,7 +211,8 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
 .subh { margin-top: var(--s5); display: grid; gap: var(--s0); }
 .subh p { color: var(--mute); font-size: var(--t-base); line-height: var(--lh-prose); }
 .phd { padding-block: var(--s6) var(--s5); display: grid; gap: var(--s2); max-width: 780px; }
-.phd h1 { font-size: var(--t-4xl); line-height: var(--lh-4xl); }
+/* Same top step as the hero (68 -> 44 -> 28 -> 18 -> 16, about 1.55 a step); the shared --t-4xl token stays 72 for the portal. */
+.phd h1 { font-size: clamp(40px, 6vw, 68px); line-height: var(--lh-4xl); }
 .phd p { font-size: var(--t-lg); line-height: var(--lh-lg); letter-spacing: var(--tr-lg); color: var(--fg2); }
 .phd + .sec, .w + .sec { border-top: 1px solid var(--line); }
 .crumb { font-size: var(--t-xs); line-height: var(--lh-xs); color: var(--mute); }
@@ -201,10 +222,16 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
 /* Card and list body copy: one size and leading everywhere. */
 .val p, .flow p, .svc p, .st, .aud > li p, div.aud p, .mth p, .sx p, .gz p, .kc p, .qa p, .step p, .dlv p, .sv ul, .pc ul, .pc .pd,
 .ankg p, .ankt span, .prn4 p, .tm-o ul, .daln, .kny, .gnote, .st13 { font-size: var(--t-base); line-height: var(--lh-prose); letter-spacing: var(--tr-base); }
+/* Reading measure: intro paragraphs about 64 characters a line, body copy at most 72 in all three languages (measured). */
+.sh p, .shd p, .phd p { max-width: 30em; }
+.qa p, .aud > li p, .go, .hn, .subh p, .ankf p { max-width: 30em; }
+/* Lawyer privacy and terms only; Kenniscentrum articles keep their own measure. */
+.legal .kct { max-width: 30em; }
 
 /* Hero */
 /* The headline spans the full width so it holds on two lines; lead and buttons sit left, the citation card right. */
-.hero { padding-block: var(--s7) var(--s6); display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); column-gap: var(--s6); align-items: start; }
+/* 07-12: text and card columns in the golden ratio (1.618 : 1), as the sample page below. */
+.hero { padding-block: var(--s7) var(--s6); display: grid; grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); column-gap: var(--s6); align-items: start; }
 .hero-t { display: contents; }
 .hero-t > * { grid-column: 1; }
 .hero-t > .lbl, .hero h1 { grid-column: 1 / -1; }
@@ -215,7 +242,7 @@ section[id], article[id], summary { scroll-margin-top: 88px; }
 .hero h1 em { color: var(--mute); }
 /* 04-12: at 320 px a 40 px "vertrouwelijkheid" is wider than the column and widens the mobile layout viewport; hyphenation is not available in every browser. */
 @media (max-width: 359px) { h1, .phd h1, .hero h1 { font-size: 32px; } }
-.lead { margin-top: var(--s4); font-size: var(--t-lg); line-height: var(--lh-lg); letter-spacing: var(--tr-lg); color: var(--fg2); max-width: 576px; }
+.lead { margin-top: var(--s4); font-size: var(--t-lg); line-height: var(--lh-lg); letter-spacing: var(--tr-lg); color: var(--fg2); max-width: 30em; }
 .hb { display: flex; flex-wrap: wrap; gap: var(--s1h); margin-top: var(--s4); }
 .hn { margin-top: var(--s2); font-size: var(--t-sm); line-height: var(--lh-sm); letter-spacing: 0; color: var(--mute); }
 /* The citation card: claim, then the verified source as the one green accent on the page. */
@@ -303,7 +330,7 @@ details.more + details.more { margin-top: var(--s1h); }
 .kny { margin: 0; padding-block: var(--s2) var(--s3); padding-inline: var(--s5) var(--s3); border-top: 1px solid var(--line); display: grid; gap: var(--s1); color: var(--fg2); }
 
 /* Sample document with its citations */
-.doc { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--s3); margin-top: var(--s5); }
+.doc { display: grid; grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); gap: var(--s3); margin-top: var(--s5); }
 /* The sample page is the one raised object, so it keeps a shadow. */
 .page { background: var(--paper); color: var(--paperfg); border-radius: var(--r-xs); padding: var(--s5); font: 400 15px/1.75 var(--f); letter-spacing: -.006em; box-shadow: var(--shadow-lg); border: 1px solid var(--line); }
 .page .ph1 { font: var(--w-head) var(--t-xs)/var(--lh-xs) var(--f); letter-spacing: var(--tr-caps); text-transform: uppercase; color: #66666c; margin-bottom: var(--s3); display: flex; justify-content: space-between; gap: var(--s1h); }
@@ -349,7 +376,7 @@ details.more + details.more { margin-top: var(--s1h); }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; flex: none; width: 16px; text-align: center; color: var(--mute); font-size: 20px; font-weight: 300; line-height: 1; }
 .faq details[open] summary::after { content: "−"; }
-.faq p { padding-bottom: var(--s3); color: var(--fg2); max-width: 680px; }
+.faq p { padding-bottom: var(--s3); color: var(--fg2); max-width: 30em; }
 .qa { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4) var(--s5); margin-top: var(--s5); }
 .qa > div { display: grid; gap: var(--s1); align-content: start; border-top: 1px solid var(--line2); padding-top: var(--s3); }
 .qa p { color: var(--mute); }
@@ -394,7 +421,7 @@ details.more + details.more { margin-top: var(--s1h); }
 .pc li::before { content: "✓"; color: var(--mute); font-weight: var(--w-head); }
 .pc .b { margin-top: auto; }
 .pc .pbadge { align-self: flex-start; font-size: var(--t-xs); line-height: var(--lh-xs); font-weight: var(--w-ui); padding: var(--s0) 10px; border: 1px solid var(--fg); border-radius: var(--r-pill); }
-.prn { font-size: var(--t-sm); line-height: var(--lh-sm); letter-spacing: 0; color: var(--mute); margin-top: var(--s3); max-width: 760px; }
+.prn { font-size: var(--t-sm); line-height: var(--lh-sm); letter-spacing: 0; color: var(--mute); margin-top: var(--s3); max-width: 30em; }
 
 /* Areas of law */
 .dal { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s1h); margin-top: var(--s5); align-items: start; }
@@ -422,7 +449,7 @@ html[lang="nl"] .facts, html[lang="nl"] .dal { -webkit-hyphens: auto; hyphens: a
 .dall { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s1h) var(--s3); }
 .dall b { display: block; font-size: var(--t-base); line-height: var(--lh-base); font-weight: var(--w-ui); }
 .dall i { display: block; font: var(--w-ui) var(--t-xs)/var(--lh-xs) var(--f); font-style: normal; letter-spacing: 0; color: var(--mute); margin-top: 2px; }
-.daln { margin-top: 20px; color: var(--mute); max-width: 760px; }
+.daln { margin-top: 20px; color: var(--mute); max-width: 30em; }
 /* Only scripts can lift the limit again, so without them every area stays visible. */
 .js #dallar.lim .dal details:nth-child(n+9), .js #dallar.lim .dalo, .js #dallar.lim .daln { display: none; }
 .b.dalm { display: none; margin: var(--s4) auto 0; width: max-content; }
@@ -576,7 +603,7 @@ body.yon { min-height: 100vh; display: grid; place-items: center; }
   .page { padding: var(--s3) 20px; }
   .phd { padding-block: var(--s5) var(--s4); }
   .cite-card { padding: var(--s3); }
-  .hb .b { flex: 1 1 auto; }
+  .hb .b { flex: 1 1 100%; }
   .st13, .kny { padding-inline: var(--s4) var(--s2); }
   .tt td.mono { white-space: normal; }
 }
