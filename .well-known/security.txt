@@ -1,4 +1,4 @@
 Contact: mailto:istinafy@gmail.com
-Expires: 2027-12-07T00:00:00Z
+Expires: 2027-12-08T00:00:00Z
 Preferred-Languages: nl, en, tr
 Canonical: https://istinafy.com/.well-known/security.txt

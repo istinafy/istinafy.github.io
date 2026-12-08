@@ -7,7 +7,12 @@
       hdr.classList.toggle("open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     };
-    btn.addEventListener("click", function () { setMenu(!hdr.classList.contains("open")); });
+    // The button follows the menu in the page, so without this Tab from it skips the links it just opened (WCAG 2.4.3).
+    btn.addEventListener("click", function () {
+      var open = !hdr.classList.contains("open"), first = open && nav.querySelector("a");
+      setMenu(open);
+      if (first) first.focus();
+    });
     nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && hdr.classList.contains("open")) { setMenu(false); btn.focus(); }
